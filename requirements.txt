@@ -1,0 +1,18 @@
+# 告诉 pip 去 PyTorch 官方指定的 CUDA 12.8 专属镜像源拉取
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+# --- LLM & Agent 框架 ---
+langgraph==1.1.10
+langchain-openai==1.2.1
+langchain-core==0.2.0
+
+# --- 向量库与模型服务 ---
+chromadb==1.5.8
+sglang==0.5.10.post1
+
+# --- Web 前端与基础网络 ---
+streamlit==1.56.0
+requests==2.32.4
+
+# --- 深度学习底座 ---
+torch==2.9.1+cu128
